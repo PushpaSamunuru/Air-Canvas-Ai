@@ -1,0 +1,4 @@
+﻿airenv/
+__pycache__/
+*.pyc
+*.log
